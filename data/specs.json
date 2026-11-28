@@ -753,6 +753,32 @@
   },
   "mailers": [
     {
+      "brand": "Mayven",
+      "title": "ההנחה הכי גדולה שעשינו השנה עדיין באתר 🔥🖤 | פרסומת (28.11)",
+      "file": "mailer-mayven-2026-11-28.html",
+      "score": "7.5",
+      "date": "28.11.2026",
+      "time": "18:08",
+      "img": "/mailers/mailer-mayven-2026-11-28.webp",
+      "offer": "25% על כל האתר + משלוח חינם (המשלוח מופיע רק בכפתורי ה-CTA שבתמונה, ל…",
+      "hook": "Hero חדש 59Ap3Kpe.png ב-CDN (לא שרת מעקב), alt: «אל תפספסי את ההנחה ה…",
+      "cta": "CTA בתמונה, פעמיים: «25% הנחה ומשלוח חינם עד אלייך <<», ועוד «25% הנח…",
+      "drive_id": "1Btb2i1pNr1d5ca3GUOzlp2IicAQqwzwL"
+    },
+    {
+      "brand": "Smiley",
+      "title": "יש לך מוצר בחינם שעדיין מחכה לך עד היום בחצות 🎁 (28.11)",
+      "file": "mailer-smiley-2026-11-28.html",
+      "score": "7.5",
+      "date": "28.11.2026",
+      "time": "17:27",
+      "img": "/mailers/mailer-smiley-2026-11-28.webp",
+      "offer": "מוצר אחד במתנה (Fresh או מארז הלבנה, או 2 קופסאות Gum), משלמים רק 40₪…",
+      "hook": "מכתב טקסט ב-HTML עם dir=rtl, בלי תמונות תוכן (רק o.gif שהוסר בצילום).",
+      "cta": "שלושה כפתורים: «SmileyFresh במתנה», «מארז ההלבנה במתנה», «2 קופסאות S…",
+      "drive_id": "1Yvd-6pLCkd4ykhcjCCY8n2WB2tY1mcUd"
+    },
+    {
       "brand": "Smiley",
       "title": "⏳, הזדמנות אחרונה לקבל את המתנה שלך (27.11)",
       "file": "mailer-smiley-2026-11-27c.html",
