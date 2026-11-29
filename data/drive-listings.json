@@ -1,6 +1,6 @@
 {
   "_doc": "Cached Drive folder listings (refreshed by the agent with the Drive connector). Used by scripts/sync-drive.mjs and the build-time gap warning; the build never calls Drive.",
-  "fetchedAt": "2026-11-28T19:12:14+02:00",
+  "fetchedAt": "2026-11-29T19:16:31+02:00",
   "kinds": {
     "videos": {
       "root": "1gyyDmx6mPXJaO0GUL_w0zFJZf5kHdpUt",
@@ -1837,6 +1837,41 @@
           "mime": "text/html",
           "modified": "2026-11-28T17:11:49.647Z",
           "folder": "1BEw4_loaI5mI5Vj6HOomKgTKseGs_sQ0"
+        },
+        {
+          "id": "1p5yuDszvTp47hZXr_eJivOEFZJ-dC6WF",
+          "name": "אפיון | Mycospring | מייל | תדריך אחרון: המבצע מסתיים היום | 7.5",
+          "mime": "text/html",
+          "modified": "2026-11-29T17:15:51.785Z",
+          "folder": "1aXYBb3YeyStLbM6XdDNew5RVdoZkVQN-"
+        },
+        {
+          "id": "1ICB9Ovso1lXchNxba_WaYsJwx8FQYB9z",
+          "name": "אפיון | Mayven | מייל | הזדמנות אחרונה לקחת 25% הנחה | 7.5",
+          "mime": "text/html",
+          "modified": "2026-11-29T17:15:52.591Z",
+          "folder": "1BEw4_loaI5mI5Vj6HOomKgTKseGs_sQ0"
+        },
+        {
+          "id": "1ze9od8r8FS-39t4sTF6hjL3kRvOpnSNg",
+          "name": "אפיון | Smiley | מייל | היי, זה איתן המנכ״ל של סמיילי | 7.5",
+          "mime": "text/html",
+          "modified": "2026-11-29T17:15:53.700Z",
+          "folder": "1e40tQrm8Y2nicZsELxywHwk85nhOKJeD"
+        },
+        {
+          "id": "1cwKKz3cHS4pmltEYtCExDXO7vSplXmUm",
+          "name": "אפיון | Pups | מייל | Fwd: נשארו רק יומיים | 7.5",
+          "mime": "text/html",
+          "modified": "2026-11-29T17:15:55.910Z",
+          "folder": "1s_bOfCQm-qTh6qPWEDvltOYQlKT0jMUP"
+        },
+        {
+          "id": "1-9DNXbQMgl9O7-6kE2b5FYMEeb0T6ptI",
+          "name": "אפיון | Smiley | מייל | היי, זה שוב איתן מסמיילי | 7.5",
+          "mime": "text/html",
+          "modified": "2026-11-29T17:15:57.146Z",
+          "folder": "1e40tQrm8Y2nicZsELxywHwk85nhOKJeD"
         }
       ]
     }
