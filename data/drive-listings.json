@@ -1,6 +1,6 @@
 {
   "_doc": "Cached Drive folder listings (refreshed by the agent with the Drive connector). Used by scripts/sync-drive.mjs and the build-time gap warning; the build never calls Drive.",
-  "fetchedAt": "2026-11-29T19:16:31+02:00",
+  "fetchedAt": "2026-11-30T19:16:14+02:00",
   "kinds": {
     "videos": {
       "root": "1gyyDmx6mPXJaO0GUL_w0zFJZf5kHdpUt",
@@ -1871,6 +1871,34 @@
           "name": "אפיון | Smiley | מייל | היי, זה שוב איתן מסמיילי | 7.5",
           "mime": "text/html",
           "modified": "2026-11-29T17:15:57.146Z",
+          "folder": "1e40tQrm8Y2nicZsELxywHwk85nhOKJeD"
+        },
+        {
+          "id": "1QCC3NGBcgF6HE9Orl_exd7YRW10027bI",
+          "name": "אפיון | GOOM | מייל | בחצות זה נגמר! 30% הנחה בפעם האחרונה השנה | 7.5",
+          "mime": "text/html",
+          "modified": "2026-11-30T17:15:38.725Z",
+          "folder": "1mFv5BuUaFai7itDS-weVwwdvrxJ5IO51"
+        },
+        {
+          "id": "1aXnGismVPH2CjMsnwrtItzhW2WcgDX1Z",
+          "name": "אפיון | Mayven | מייל | פספסת את הבלאק פריידי? יש לך עוד הזדמנות | 7.5",
+          "mime": "text/html",
+          "modified": "2026-11-30T17:15:40.229Z",
+          "folder": "1BEw4_loaI5mI5Vj6HOomKgTKseGs_sQ0"
+        },
+        {
+          "id": "1_kcp6vVBZBper9wvu0dxqW5kaHqZOQJK",
+          "name": "אפיון | Pups | מייל | אחרון! המבצע הכי גדול שלנו נסגר הלילה | 7.5",
+          "mime": "text/html",
+          "modified": "2026-11-30T17:15:41.033Z",
+          "folder": "1s_bOfCQm-qTh6qPWEDvltOYQlKT0jMUP"
+        },
+        {
+          "id": "1dXFa_61dkCwNEdqA4zogViIul9_NJXoy",
+          "name": "אפיון | Smiley | מייל | Black Friday נגמר - White Friday מתחיל | 7.5",
+          "mime": "text/html",
+          "modified": "2026-11-30T17:15:40.105Z",
           "folder": "1e40tQrm8Y2nicZsELxywHwk85nhOKJeD"
         }
       ]

@@ -754,6 +754,58 @@
   "mailers": [
     {
       "brand": "Smiley",
+      "title": "Black Friday נגמר - White Friday מתחיל. (30.11)",
+      "file": "mailer-smiley-2026-11-30.html",
+      "score": "7.5",
+      "date": "30.11.2026",
+      "time": "12:41",
+      "img": "/mailers/mailer-smiley-2026-11-30.webp",
+      "offer": "שלושת המוצרים יחד ב-80₪ (לא מתנה + 40₪ משלוח כמו ב-27–29.11).",
+      "hook": "מכתב טקסט ב-HTML עם dir=rtl, בלי lang ובלי תמונות תוכן (רק o.gif שהוס…",
+      "cta": "כפתור אחד: «בדיקת זמינות למבצע 👈».",
+      "drive_id": "1dXFa_61dkCwNEdqA4zogViIul9_NJXoy"
+    },
+    {
+      "brand": "Pups",
+      "title": "אחרון! המבצע הכי גדול שלנו נסגר הלילה ⏳ (30.11)",
+      "file": "mailer-pups-2026-11-30.html",
+      "score": "7.5",
+      "date": "30.11.2026",
+      "time": "10:22",
+      "img": "/mailers/mailer-pups-2026-11-30.webp",
+      "offer": "עד 50% הנחה + 3 מתנות עד 23:59 הלילה",
+      "hook": "מייל תמונות: שש תמונות תוכן ב-track.trypups.com (שרת מעקב) ולכן בצילו…",
+      "cta": "אין כפתור CTA בגוף",
+      "drive_id": "1_kcp6vVBZBper9wvu0dxqW5kaHqZOQJK"
+    },
+    {
+      "brand": "Mayven",
+      "title": "פספסת את הבלאק פריידי? יש לך עוד הזדמנות 🤩 | פרסומת (30.11)",
+      "file": "mailer-mayven-2026-11-30.html",
+      "score": "7.5",
+      "date": "30.11.2026",
+      "time": "10:14",
+      "img": "/mailers/mailer-mayven-2026-11-30.webp",
+      "offer": "20% על האתר + משלוח חינם, וכובע מתנה בקנייה מעל 379₪ לאחר הנחות, עד 1…",
+      "hook": "Hero חדש 1nA5ZQL5.png ב-CDN mtynbn (לא שרת מעקב), 1080×4387, alt «סיי…",
+      "cta": "ה-CTA העיקרי כתוב רק בתוך תמונת ה-hero («קחי 20% הנחה ומשלוח חינם <<»…",
+      "drive_id": "1aXnGismVPH2CjMsnwrtItzhW2WcgDX1Z"
+    },
+    {
+      "brand": "GOOM",
+      "title": "בחצות זה נגמר! 30% הנחה בפעם האחרונה השנה ⏳ (30.11)",
+      "file": "mailer-goom-2026-11-30.html",
+      "score": "7.5",
+      "date": "30.11.2026",
+      "time": "09:25",
+      "img": "/mailers/mailer-goom-2026-11-30.webp",
+      "offer": "30% על כל האתר עם קוד FAMILY, עד הלילה בחצות / 23:59.",
+      "hook": "באנר חדש fQahY6UA.png ב-CDN (לא שרת מעקב), 1121×1403, alt «לוגו goom»",
+      "cta": "שלושה CTA בטקסט, כולם לאותו יעד Flashy: «לניצול ההטבה >>> https://goo…",
+      "drive_id": "1QCC3NGBcgF6HE9Orl_exd7YRW10027bI"
+    },
+    {
+      "brand": "Smiley",
       "title": "היי, זה שוב איתן מסמיילי (29.11)",
       "file": "mailer-smiley-2026-11-29b.html",
       "score": "7.5",
