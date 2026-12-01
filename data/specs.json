@@ -753,6 +753,58 @@
   },
   "mailers": [
     {
+      "brand": "EcoSupp",
+      "title": "החורף מגיע. יש דברים שכדאי שיהיו בבית. (פרסומת) (1.12)",
+      "file": "mailer-ecosupp-2026-12-01.html",
+      "score": "7.5",
+      "date": "01.12.2026",
+      "time": "19:01",
+      "img": "/mailers/mailer-ecosupp-2026-12-01.webp",
+      "offer": "10% על כל המוצרים + משלוח חינם, עם קוד WINTER10, עד 20.12.26, כולל כפ…",
+      "hook": "מייל כמעט כולו תמונות WebP ב-CDN 737p6g (לא שרת מעקב), עם כפילות מובה…",
+      "cta": "CTA בתמונות: «לגלות את התוספים…», «להכיר את…» לכל מוצר, «מצטרפים למנו…",
+      "drive_id": "1upPEHlfwp-h67tj0Oh9eFhueAexAyESN"
+    },
+    {
+      "brand": "Mycospring",
+      "title": "הפעם המתנה היא לא בשבילכם ✨ (פרסומת) (1.12)",
+      "file": "mailer-mycospring-2026-12-01.html",
+      "score": "7.5",
+      "date": "01.12.2026",
+      "time": "18:17",
+      "img": "/mailers/mailer-mycospring-2026-12-01.webp",
+      "offer": "אין הנחה או קוד.",
+      "hook": "לוגו LsKBbOOA.png בלי alt.",
+      "cta": "קישור @mycospring_israel, «המומלצים שלנו», ניווט «חנות הפטריות / הנמכ…",
+      "drive_id": "1Ncx_zP22tDjnvPrW1sqLK1UPX63Jn_Yu"
+    },
+    {
+      "brand": "Mayven",
+      "title": "יום אחרון לחגיגות סייבר מאנדיי עם 20% הנחה + מתנה בכל קנייה 🔥| פרסומת (1.12)",
+      "file": "mailer-mayven-2026-12-01.html",
+      "score": "7.5",
+      "date": "01.12.2026",
+      "time": "10:11",
+      "img": "/mailers/mailer-mayven-2026-12-01.webp",
+      "offer": "אותה הצעה כמו 30.11: 20% + משלוח חינם + כובע מתנה מעל 379₪, עד 1.12.2…",
+      "hook": "חדש מול 30.11: באנר 7tsJRldV.png 1080×101, mayven + «CYBER MONDAY», ב…",
+      "cta": "ה-CTA כתוב רק בתוך ה-GIF וה-hero, לא כטקסט HTML.",
+      "drive_id": "1OmyqiOfQuSJcBBYrVQmzzYvqJ2PFzDK-"
+    },
+    {
+      "brand": "Mycospring",
+      "title": "עוד הזדמנות אחת, עד חצות (פרסומת) (30.11)",
+      "file": "mailer-mycospring-2026-11-30.html",
+      "score": "7.5",
+      "date": "30.11.2026",
+      "time": "21:01",
+      "img": "/mailers/mailer-mycospring-2026-11-30.webp",
+      "offer": "15% על כל האתר, כולל באנדלים וכפל הנחות, עם קוד LAST15, עד חצות 30.11…",
+      "hook": "לוגו LsKBbOOA.png ופס אמון 3ccUMaVi.png משותפים (בלי alt).",
+      "cta": "CTA חוזר «קנו עכשיו בכפל הנחות» על כל מארז, ו«הזדמנות אחרונה לאיזה מו…",
+      "drive_id": "1aaKg8olHoCMsevQWvXgQFLhHf7A8k8T_"
+    },
+    {
       "brand": "Smiley",
       "title": "Black Friday נגמר - White Friday מתחיל. (30.11)",
       "file": "mailer-smiley-2026-11-30.html",
