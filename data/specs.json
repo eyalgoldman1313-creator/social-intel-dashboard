@@ -753,6 +753,32 @@
   },
   "mailers": [
     {
+      "brand": "Fill It",
+      "title": "סופגניות כן, נפיחות? פחות. כך תעשי את זה >> | פרסומת (2.12)",
+      "file": "mailer-fillit-2026-12-02.html",
+      "score": "7.5",
+      "date": "02.12.2026",
+      "time": "11:07",
+      "img": "/mailers/mailer-fillit-2026-12-02.webp",
+      "offer": "אין הנחה, קוד, מחיר או תאריך סיום.",
+      "hook": "מייל כמעט כולו שתי תמונות ב-cdn.flashyapp.com/enyhfj (לא שרת מעקב).",
+      "cta": "כל ה-CTA בתמונות: «לגלות את SHAPE <<», «להכיר את SHAPE COMPLEX <<», «…",
+      "drive_id": "1lrq8I8MGDaq4kOp1s3rN4P-bQ46FoyN5"
+    },
+    {
+      "brand": "Tevakid",
+      "title": "הבוקר כבר רגוע. ועכשיו – גם הלילה 🌙 (1.12)",
+      "file": "mailer-tevakid-2026-12-01.html",
+      "score": "7.5",
+      "date": "01.12.2026",
+      "time": "20:47",
+      "img": "/mailers/mailer-tevakid-2026-12-01.webp",
+      "offer": "אין קוד הנחה ואין תאריך סיום.",
+      "hook": "לוגו «טבע קיד» עם alt.",
+      "cta": "CTA ב-HTML: «לג'לי לילה ‹», «לרכישה ‹», «למארז ‹», «אני רוצה ג'לי ליל…",
+      "drive_id": "18A_P1uD6FA5wwYOjEyC2cZD5eM5zFkfp"
+    },
+    {
       "brand": "EcoSupp",
       "title": "החורף מגיע. יש דברים שכדאי שיהיו בבית. (פרסומת) (1.12)",
       "file": "mailer-ecosupp-2026-12-01.html",

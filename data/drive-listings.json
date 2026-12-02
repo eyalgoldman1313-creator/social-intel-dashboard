@@ -1,6 +1,6 @@
 {
   "_doc": "Cached Drive folder listings (refreshed by the agent with the Drive connector). Used by scripts/sync-drive.mjs and the build-time gap warning; the build never calls Drive.",
-  "fetchedAt": "2026-12-01T19:18:56+02:00",
+  "fetchedAt": "2026-12-02T19:15:43+02:00",
   "kinds": {
     "videos": {
       "root": "1gyyDmx6mPXJaO0GUL_w0zFJZf5kHdpUt",
@@ -1928,6 +1928,20 @@
           "mime": "text/html",
           "modified": "2026-12-01T17:18:22.614Z",
           "folder": "1y77XQdIhyBfgQLzORbQB5v6-svyffDOr"
+        },
+        {
+          "id": "18A_P1uD6FA5wwYOjEyC2cZD5eM5zFkfp",
+          "name": "אפיון | Tevakid | מייל | הבוקר כבר רגוע. ועכשיו – גם הלילה | 7.5",
+          "mime": "text/html",
+          "modified": "2026-12-02T17:15:25.301Z",
+          "folder": "11j8VbsNC4bGw3Vrv27TD8Pe8BDByeuXm"
+        },
+        {
+          "id": "1lrq8I8MGDaq4kOp1s3rN4P-bQ46FoyN5",
+          "name": "אפיון | Fill It | מייל | סופגניות כן, נפיחות? פחות. כך תעשי את זה | 7.5",
+          "mime": "text/html",
+          "modified": "2026-12-02T17:15:25.827Z",
+          "folder": "1sgqYw5-mxMx2gQwlh3tcfty6ClArBtT0"
         }
       ]
     }
