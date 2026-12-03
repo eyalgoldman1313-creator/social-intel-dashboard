@@ -1,6 +1,6 @@
 {
   "_doc": "Cached Drive folder listings (refreshed by the agent with the Drive connector). Used by scripts/sync-drive.mjs and the build-time gap warning; the build never calls Drive.",
-  "fetchedAt": "2026-12-02T19:15:43+02:00",
+  "fetchedAt": "2026-12-03T19:13:00+02:00",
   "kinds": {
     "videos": {
       "root": "1gyyDmx6mPXJaO0GUL_w0zFJZf5kHdpUt",
@@ -1942,6 +1942,13 @@
           "mime": "text/html",
           "modified": "2026-12-02T17:15:25.827Z",
           "folder": "1sgqYw5-mxMx2gQwlh3tcfty6ClArBtT0"
+        },
+        {
+          "id": "1UsTMHzC21n-CRYWtLPvNasXi0qcqX49l",
+          "name": "אפיון | Mycospring | מייל | סוף שבוע בקצב אחר | 7.5",
+          "mime": "text/html",
+          "modified": "2026-12-03T17:12:47.787Z",
+          "folder": "1aXYBb3YeyStLbM6XdDNew5RVdoZkVQN-"
         }
       ]
     }

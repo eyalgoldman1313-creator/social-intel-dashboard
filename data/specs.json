@@ -753,6 +753,19 @@
   },
   "mailers": [
     {
+      "brand": "Mycospring",
+      "title": "סוף שבוע בקצב אחר 🌿 (פרסומת) (3.12)",
+      "file": "mailer-mycospring-2026-12-03.html",
+      "score": "7.5",
+      "date": "03.12.2026",
+      "time": "18:38",
+      "img": "/mailers/mailer-mycospring-2026-12-03.webp",
+      "offer": "אין הנחה, קוד או תוקף מבצע.",
+      "hook": "לוגו LsKBbOOA.png בלי alt (משותף למיילים קודמים).",
+      "cta": "אין כפתור CTA ייעודי להשתתפות בסטורי (ב-1.12 הייתה הידית בגוף).",
+      "drive_id": "1UsTMHzC21n-CRYWtLPvNasXi0qcqX49l"
+    },
+    {
       "brand": "Fill It",
       "title": "סופגניות כן, נפיחות? פחות. כך תעשי את זה >> | פרסומת (2.12)",
       "file": "mailer-fillit-2026-12-02.html",
