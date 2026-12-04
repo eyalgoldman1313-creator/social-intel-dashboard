@@ -753,6 +753,19 @@
   },
   "mailers": [
     {
+      "brand": "Tevakid",
+      "title": "8 ימים של אור ולא של מאבקים 🕎 (3.12)",
+      "file": "mailer-tevakid-2026-12-03.html",
+      "score": "7.5",
+      "date": "03.12.2026",
+      "time": "20:48",
+      "img": "/mailers/mailer-tevakid-2026-12-03.webp",
+      "offer": "10% נוספת על כל המארזים עם HANUKA10 עד 12.12.2026, בלי כפל עם קודים א…",
+      "hook": "לוגו משותף עם 1.12, alt «טבע קיד».",
+      "cta": "CTA ב-HTML: «למבצע חנוכה», «לג'לי פלא», «לבחירת מארז», «לג'לי לילה»,…",
+      "drive_id": "1Rar7GiRx15hmDKrBXUvPk4e8Kw9X6vqs"
+    },
+    {
       "brand": "Mycospring",
       "title": "סוף שבוע בקצב אחר 🌿 (פרסומת) (3.12)",
       "file": "mailer-mycospring-2026-12-03.html",
