@@ -753,6 +753,19 @@
   },
   "mailers": [
     {
+      "brand": "Fill It",
+      "title": "ששש... מתנה סודית מחכה לך, רק לחנוכה >> | פרסומת (6.12)",
+      "file": "mailer-fillit-2026-12-06.html",
+      "score": "7.5",
+      "date": "06.12.2026",
+      "time": "10:36",
+      "img": "/mailers/mailer-fillit-2026-12-06.webp",
+      "offer": "אין קוד ואין מחיר.",
+      "hook": "מייל כמעט כולו תמונות.",
+      "cta": "כל ה-CTA בתמונות: «לבחירת השלישייה שלי <<», «לא בטוחה? לשאלון ההתאמה…",
+      "drive_id": "1cCnHiV6TFMjtb4mOEXnM-9wY05RqYZdr"
+    },
+    {
       "brand": "Tevakid",
       "title": "8 ימים של אור ולא של מאבקים 🕎 (3.12)",
       "file": "mailer-tevakid-2026-12-03.html",

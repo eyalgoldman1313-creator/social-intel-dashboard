@@ -1,6 +1,6 @@
 {
   "_doc": "Cached Drive folder listings (refreshed by the agent with the Drive connector). Used by scripts/sync-drive.mjs and the build-time gap warning; the build never calls Drive.",
-  "fetchedAt": "2026-12-04T19:11:46+02:00",
+  "fetchedAt": "2026-12-06T19:14:03+02:00",
   "kinds": {
     "videos": {
       "root": "1gyyDmx6mPXJaO0GUL_w0zFJZf5kHdpUt",
@@ -1956,6 +1956,13 @@
           "mime": "text/html",
           "modified": "2026-12-04T17:11:34.250Z",
           "folder": "11j8VbsNC4bGw3Vrv27TD8Pe8BDByeuXm"
+        },
+        {
+          "id": "1cCnHiV6TFMjtb4mOEXnM-9wY05RqYZdr",
+          "name": "אפיון | Fill It | מייל | ששש... מתנה סודית מחכה לך, רק לחנוכה | 7.5",
+          "mime": "text/html",
+          "modified": "2026-12-06T17:13:43.870Z",
+          "folder": "1sgqYw5-mxMx2gQwlh3tcfty6ClArBtT0"
         }
       ]
     }
