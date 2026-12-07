@@ -7,6 +7,7 @@ import { brandId, carryForward, lookupPrev, mergeAliases, mergeImported, prevInd
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const GOOM_TIKTOKS = ['tiktok-goom-d178017e', 'tiktok-goom-f965b98f', 'tiktok-goom-730268ad'];
+const GOOM_065 = 'tiktok-goom-065ae965';
 const link = (id) => `https://drive.google.com/file/d/${id}/view`;
 
 test('carryForward keeps image_source and a known format', () => {
@@ -312,6 +313,29 @@ test('regression fixture: the three GOOM TikToks dropped on 09.11 are all preser
   assert.equal(JSON.stringify(driveLinks), before);
 });
 
+test('tiktok-goom-065ae965 is kept when a TikTok scan omits it', () => {
+  const driveLinks = {
+    [GOOM_065]: {
+      spec: 'https://drive.google.com/file/d/1U4buUSILyNDpO8Qelr-OgkFiIMEAbiTi/view',
+      script: 'https://drive.google.com/file/d/1OAEcIHPjtoH6Aks2cNTM7iRVuNLshe52/view',
+    },
+  };
+  const before = JSON.stringify(driveLinks);
+  const prev = [
+    { id: GOOM_065, source: 'tiktok', brand: 'goom', status: 'active', post_url: 'https://www.tiktok.com/@goom.co.il/video/7521355098941918472', views: 100 },
+    { id: 'tiktok-goom-plain', source: 'tiktok', brand: 'goom', status: 'active' },
+  ];
+  const items = [{ id: 'tiktok-goom-other', source: 'tiktok', brand: 'goom', status: 'active' }];
+  const calls = [];
+  retainUnimported(items, prev, new Set(['tiktok']), { driveLinks, warn: (kept) => calls.push(kept.map((i) => i.id)) });
+  assert.deepEqual(calls, [[GOOM_065]]);
+  assert.equal(items.filter((i) => i.id === GOOM_065).length, 1);
+  assert.equal(items.find((i) => i.id === GOOM_065).status, 'unknown');
+  assert.equal(items.find((i) => i.id === GOOM_065).post_url, prev[0].post_url);
+  assert.equal(items.some((i) => i.id === 'tiktok-goom-plain'), false);
+  assert.equal(JSON.stringify(driveLinks), before);
+});
+
 test('dry run against current creatives: omitting the three GOOM TikToks keeps all of them', () => {
   const creatives = JSON.parse(readFileSync(join(root, 'data/creatives.json'), 'utf8'));
   const driveLinks = JSON.parse(readFileSync(join(root, 'data/drive-links.json'), 'utf8'));
@@ -343,6 +367,29 @@ test('dry run against current creatives: omitting the three GOOM TikToks keeps a
     assert.equal(original.data_notes, stored[id].data_notes);
   }
   assert.equal(JSON.stringify(driveLinks), linksBefore);
+});
+
+test('dry run against current creatives: omitting tiktok-goom-065ae965 keeps it', () => {
+  const creatives = JSON.parse(readFileSync(join(root, 'data/creatives.json'), 'utf8'));
+  const driveLinks = JSON.parse(readFileSync(join(root, 'data/drive-links.json'), 'utf8'));
+  const linksBefore = JSON.stringify(driveLinks[GOOM_065]);
+  const prev = creatives.items;
+  const card = prev.find((i) => i.id === GOOM_065);
+  assert.ok(card);
+  assert.equal(card.source, 'tiktok');
+  assert.equal(card.brand, 'goom');
+  const statusBefore = card.status;
+  const notesBefore = card.data_notes;
+  const incoming = prev.filter((i) => i.source === 'tiktok' && i.id !== GOOM_065).map((i) => structuredClone(i));
+  const calls = [];
+  mergeImported(incoming, prev, new Set(['tiktok']), { driveLinks, warn: (kept) => calls.push(kept.map((i) => i.id)) });
+  assert.deepEqual(calls, [[GOOM_065]]);
+  const kept = incoming.filter((i) => i.id === GOOM_065);
+  assert.equal(kept.length, 1);
+  assert.equal(kept[0].status, 'unknown');
+  assert.equal(card.status, statusBefore);
+  assert.equal(card.data_notes, notesBefore);
+  assert.equal(JSON.stringify(driveLinks[GOOM_065]), linksBefore);
 });
 
 test('an alias merge is not undone when the folded card has Drive links', () => {
