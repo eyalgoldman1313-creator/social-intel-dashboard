@@ -1,6 +1,6 @@
 {
   "_doc": "Cached Drive folder listings (refreshed by the agent with the Drive connector). Used by scripts/sync-drive.mjs and the build-time gap warning; the build never calls Drive.",
-  "fetchedAt": "2026-12-06T19:14:03+02:00",
+  "fetchedAt": "2026-12-08T19:13:01+02:00",
   "kinds": {
     "videos": {
       "root": "1gyyDmx6mPXJaO0GUL_w0zFJZf5kHdpUt",
@@ -1963,6 +1963,13 @@
           "mime": "text/html",
           "modified": "2026-12-06T17:13:43.870Z",
           "folder": "1sgqYw5-mxMx2gQwlh3tcfty6ClArBtT0"
+        },
+        {
+          "id": "1l_z7alKBSG5F2SLzKnfyzzblGNusX0KM",
+          "name": "אפיון | Smiley | מייל | אני מתנצלת מראש | 7",
+          "mime": "text/html",
+          "modified": "2026-12-08T17:12:37.474Z",
+          "folder": "1e40tQrm8Y2nicZsELxywHwk85nhOKJeD"
         }
       ]
     }

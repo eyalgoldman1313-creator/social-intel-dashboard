@@ -753,6 +753,19 @@
   },
   "mailers": [
     {
+      "brand": "Smiley",
+      "title": "אני מתנצלת מראש 🙈 (8.12)",
+      "file": "mailer-smiley-2026-12-08.html",
+      "score": "7",
+      "date": "08.12.2026",
+      "time": "18:25",
+      "img": "/mailers/mailer-smiley-2026-12-08.webp",
+      "offer": "«SmileyFresh ב-189.90₪ במקום 272.90₪, עם משלוח חינם»",
+      "hook": "«היי, זאת הילה מסמיילי.",
+      "cta": "קישור טקסט יחיד, מודגש ומסומן בקו תחתון בסגול, עם 👈: «אני רוצה את הב…",
+      "drive_id": "1l_z7alKBSG5F2SLzKnfyzzblGNusX0KM"
+    },
+    {
       "brand": "Fill It",
       "title": "ששש... מתנה סודית מחכה לך, רק לחנוכה >> | פרסומת (6.12)",
       "file": "mailer-fillit-2026-12-06.html",
