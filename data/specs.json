@@ -753,6 +753,32 @@
   },
   "mailers": [
     {
+      "brand": "Mycospring",
+      "title": "חוסן לא נבנה ביום אחד (פרסומת) (10.12)",
+      "file": "mailer-mycospring-2026-12-10.html",
+      "score": "7",
+      "date": "10.12.2026",
+      "time": "10:34",
+      "img": "/mailers/mailer-mycospring-2026-12-10.webp",
+      "offer": "אין הנחה, קוד או מחיר.",
+      "hook": "רצועת לוגו MYCOSPRING, שורת ניווט («חנות הפטריות», «הנמכרים ביותר», S…",
+      "cta": "שלושה CTA בולטים: כפתור הטקסט «לא רק בחורף.",
+      "drive_id": "1xfJ6p6Z5gRr49idBKaSMmZyIFvJCtSfg"
+    },
+    {
+      "brand": "Mayven",
+      "title": "בואי לממש את הנקודות שצברת ולהנות מהנחה של עד 120 ש״ח 💰 | פרסומת (10.12)",
+      "file": "mailer-mayven-2026-12-10.html",
+      "score": "7",
+      "date": "10.12.2026",
+      "time": "09:52",
+      "img": "/mailers/mailer-mayven-2026-12-10.webp",
+      "offer": "ממשי עד 1,200 נקודות בצ'ק אאוט + משלוח חינם, עד היום בחצות.",
+      "hook": "פס כותרת כהה עם לוגו mayven ופיל סגול «מימוש עד 1,200 נקודות», ואז תג…",
+      "cta": "שלושה כפתורים בתמונה: «צאי לשופינג עם נקודות» פעמיים ו«לשופינג עם כפל…",
+      "drive_id": "1Zo5H_zU0Ers3mtFlG8YDxMv06NwLf5y_"
+    },
+    {
       "brand": "Smiley",
       "title": "אני מתנצלת מראש 🙈 (8.12)",
       "file": "mailer-smiley-2026-12-08.html",

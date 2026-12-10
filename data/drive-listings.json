@@ -1,6 +1,6 @@
 {
   "_doc": "Cached Drive folder listings (refreshed by the agent with the Drive connector). Used by scripts/sync-drive.mjs and the build-time gap warning; the build never calls Drive.",
-  "fetchedAt": "2026-12-08T19:13:01+02:00",
+  "fetchedAt": "2026-12-10T19:18:39+02:00",
   "kinds": {
     "videos": {
       "root": "1gyyDmx6mPXJaO0GUL_w0zFJZf5kHdpUt",
@@ -1970,6 +1970,20 @@
           "mime": "text/html",
           "modified": "2026-12-08T17:12:37.474Z",
           "folder": "1e40tQrm8Y2nicZsELxywHwk85nhOKJeD"
+        },
+        {
+          "id": "1Zo5H_zU0Ers3mtFlG8YDxMv06NwLf5y_",
+          "name": "אפיון | Mayven | מייל | בואי לממש את הנקודות שצברת | 7",
+          "mime": "text/html",
+          "modified": "2026-12-10T17:18:13.330Z",
+          "folder": "1BEw4_loaI5mI5Vj6HOomKgTKseGs_sQ0"
+        },
+        {
+          "id": "1xfJ6p6Z5gRr49idBKaSMmZyIFvJCtSfg",
+          "name": "אפיון | Mycospring | מייל | חוסן לא נבנה ביום אחד | 7",
+          "mime": "text/html",
+          "modified": "2026-12-10T17:17:47.333Z",
+          "folder": "1aXYBb3YeyStLbM6XdDNew5RVdoZkVQN-"
         }
       ]
     }
