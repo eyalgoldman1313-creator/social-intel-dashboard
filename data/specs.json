@@ -753,6 +753,19 @@
   },
   "mailers": [
     {
+      "brand": "Tevakid",
+      "title": "תזכורת אחרונה: 10% הנחה של חנוכה 🕎 (11.12)",
+      "file": "mailer-tevakid-2026-12-11.html",
+      "score": "7",
+      "date": "11.12.2026",
+      "time": "10:20",
+      "img": "/mailers/mailer-tevakid-2026-12-11.webp",
+      "offer": "10% הנחה נוספת על כל המארזים עם HANUKA10 עד 12.12.2026, בלי כפל עם קו…",
+      "hook": "פס זהב עליון: «מבצע חנוכה | 10% הנחה נוספת עם הקוד HANUKA10», לוגו, ו…",
+      "cta": "שישה CTA טקסטואליים כמו ב-3.12: «למבצע חנוכה», «לג'לי פלא», «לבחירת מ…",
+      "drive_id": "1nfDZu_nC20QLjc3c4mjJ-hZGufQpi2Kd"
+    },
+    {
       "brand": "Mycospring",
       "title": "חוסן לא נבנה ביום אחד (פרסומת) (10.12)",
       "file": "mailer-mycospring-2026-12-10.html",

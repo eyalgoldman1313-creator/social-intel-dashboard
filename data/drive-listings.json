@@ -1,6 +1,6 @@
 {
   "_doc": "Cached Drive folder listings (refreshed by the agent with the Drive connector). Used by scripts/sync-drive.mjs and the build-time gap warning; the build never calls Drive.",
-  "fetchedAt": "2026-12-10T19:18:39+02:00",
+  "fetchedAt": "2026-12-11T19:19:05+02:00",
   "kinds": {
     "videos": {
       "root": "1gyyDmx6mPXJaO0GUL_w0zFJZf5kHdpUt",
@@ -1984,6 +1984,13 @@
           "mime": "text/html",
           "modified": "2026-12-10T17:17:47.333Z",
           "folder": "1aXYBb3YeyStLbM6XdDNew5RVdoZkVQN-"
+        },
+        {
+          "id": "1nfDZu_nC20QLjc3c4mjJ-hZGufQpi2Kd",
+          "name": "אפיון | Tevakid | מייל | תזכורת אחרונה: 10% הנחה של חנוכה | 7",
+          "mime": "text/html",
+          "modified": "2026-12-11T17:18:42.256Z",
+          "folder": "11j8VbsNC4bGw3Vrv27TD8Pe8BDByeuXm"
         }
       ]
     }
