@@ -533,6 +533,9 @@ console.log(`built ${scans.length} scan page(s) → dist/`);
   for (const u of r.unknown) console.warn(`! drive: ${u.id} not in data/drive-names.json (${u.files[0]})`);
   if (r.outdated.length) { for (const o of r.outdated) console.error(`✗ drive: link to outdated file "${o.name}" (${o.id}) in ${o.files.join(', ')}`); console.error('build failed: links to [גרסה…] files – point them to the current version'); process.exit(1); }
   console.log(`drive links OK: ${r.total} files, none outdated`);
+  const { runDriveCardCheck } = await import('./check-drive-cards.mjs');
+  const cards = runDriveCardCheck(root, []);
+  if (!cards.ok) { console.error('build failed: a Drive-linked card is missing from data/creatives.json'); process.exit(1); }
   const { checkPending } = await import('./check-pending.mjs');
   for (const w of checkPending()) console.warn('! pending: ' + w);
   const { driveGaps } = await import('./sync-drive.mjs'); // cached listing only – no Drive access at build time
