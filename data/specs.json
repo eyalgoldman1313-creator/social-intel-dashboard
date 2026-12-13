@@ -753,6 +753,19 @@
   },
   "mailers": [
     {
+      "brand": "Fill It",
+      "title": "אל תקני עוד תוסף לפני שקראת את זה >> | פרסומת (13.12)",
+      "file": "mailer-fillit-2026-12-13.html",
+      "score": "7",
+      "date": "13.12.2026",
+      "time": "12:16",
+      "img": "/mailers/mailer-fillit-2026-12-13.webp",
+      "offer": "אין קוד, מחיר, הנחה או משלוח חינם.",
+      "hook": "כמעט כל המייל תמונת רקע אחת: cdn.flashyapp.com/enyhfj/t7Irm2kF.png, 8…",
+      "cta": "שני כפתורים בתמונה: «מעבר לאתר >>» (אחרי ה-Hero) ו«הצטרפי גם את >>» (…",
+      "drive_id": "1X7jXSkbylplqMCp7IJkl_7gGvATe9jmF"
+    },
+    {
       "brand": "Smiley",
       "title": "הצהוב בשיניים זה לא רק כתם (12.12)",
       "file": "mailer-smiley-2026-12-12.html",
