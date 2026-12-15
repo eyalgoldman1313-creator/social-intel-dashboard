@@ -753,6 +753,32 @@
   },
   "mailers": [
     {
+      "brand": "Smiley",
+      "title": "הסתכלת על השיניים שלך לאחרונה? (15.12)",
+      "file": "mailer-smiley-2026-12-15.html",
+      "score": "6.5",
+      "date": "15.12.2026",
+      "time": "18:03",
+      "img": "/mailers/mailer-smiley-2026-12-15.webp",
+      "offer": "1+1 על SmileyGum: 179.90₪ במקום 479.80₪, משלוח חינם ו-30 יום החזר כספ…",
+      "hook": "בלוק תמונה ראשון ברוחב מלא, עם alt שנפתח ב«יש לך עשירית שנייה» וממשיך…",
+      "cta": "אין כפתור מפורש",
+      "drive_id": "1F4YJ5Ib-nV6QudlNOdssjMrBqhL7UY4f"
+    },
+    {
+      "brand": "Mayven",
+      "title": "END OF YEAR SALE - 15% OFF SITEWIDE 💥 | פרסומת (15.12)",
+      "file": "mailer-mayven-2026-12-15.html",
+      "score": "6.5",
+      "date": "15.12.2026",
+      "time": "10:20",
+      "img": "/mailers/mailer-mayven-2026-12-15.webp",
+      "offer": "15% הנחה על כל האתר + משלוח חינם (בכפתורים «15% הנחה ומשלוח חינם >>>»…",
+      "hook": "פס שחור עם לוגו «mayven» בפיל, ו«❄ 15% הנחה» בפיל כחול-לבן מימין.",
+      "cta": "שלושה כפתורים באותו נוסח, «15% הנחה ומשלוח חינם >>>» (אחרי ה-Hero, אח…",
+      "drive_id": "16urK2zcP5JDJ3LoD7e99nLsZ5UVcDzNn"
+    },
+    {
       "brand": "Tevakid",
       "title": "השעה 22:00 והילד עדיין ער? 🌙 (14.12)",
       "file": "mailer-tevakid-2026-12-14.html",
