@@ -1,6 +1,6 @@
 {
   "_doc": "Cached Drive folder listings (refreshed by the agent with the Drive connector). Used by scripts/sync-drive.mjs and the build-time gap warning; the build never calls Drive.",
-  "fetchedAt": "2026-12-16T19:10:00+02:00",
+  "fetchedAt": "2026-12-17T19:12:00+02:00",
   "kinds": {
     "videos": {
       "root": "1gyyDmx6mPXJaO0GUL_w0zFJZf5kHdpUt",
@@ -2033,6 +2033,20 @@
           "mime": "text/html",
           "modified": "2026-12-16T17:08:48.802Z",
           "folder": "1sgqYw5-mxMx2gQwlh3tcfty6ClArBtT0"
+        },
+        {
+          "id": "1l_mxFlNM5_1Eo5vS0rEsTQ-kPXuhUkj-",
+          "name": "אפיון | Mayven | מייל | 15% הנחה על כל האתר - רק עד חצות | 7",
+          "mime": "text/html",
+          "modified": "2026-12-17T17:10:34.556Z",
+          "folder": "1BEw4_loaI5mI5Vj6HOomKgTKseGs_sQ0"
+        },
+        {
+          "id": "153EKTtwjYexpuLIQJTN_MtnuPglTyXrt",
+          "name": "אפיון | EcoSupp | מייל | Your Smart Wellness Plan 2027: הופכים בריאות להרגל יומיומי | 7",
+          "mime": "text/html",
+          "modified": "2026-12-17T17:10:39.013Z",
+          "folder": "1y77XQdIhyBfgQLzORbQB5v6-svyffDOr"
         }
       ]
     }

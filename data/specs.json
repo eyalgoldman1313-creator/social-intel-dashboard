@@ -753,6 +753,32 @@
   },
   "mailers": [
     {
+      "brand": "EcoSupp",
+      "title": "Your Smart Wellness Plan 2027: הופכים בריאות להרגל יומיומי ✨ [פרסומת] (17.12)",
+      "file": "mailer-ecosupp-2026-12-17.html",
+      "score": "7",
+      "date": "17.12.2026",
+      "time": "19:02",
+      "img": "/mailers/mailer-ecosupp-2026-12-17.webp",
+      "offer": "אין קוד ואין הנחה על מוצר.",
+      "hook": "לוגו ECOSUPP, ואחריו תמונת Hero: צורה ירוקה תלת-ממדית של לולאה ומדרגו…",
+      "cta": "כפתורים בתמונה: «להצטרפות לתוכנית הבריאות» (בבלוק המנוי) ו«קחו אותי ל…",
+      "drive_id": "153EKTtwjYexpuLIQJTN_MtnuPglTyXrt"
+    },
+    {
+      "brand": "Mayven",
+      "title": "15% הנחה על כל האתר - רק עד חצות ⏳ | פרסומת (17.12)",
+      "file": "mailer-mayven-2026-12-17.html",
+      "score": "7",
+      "date": "17.12.2026",
+      "time": "10:38",
+      "img": "/mailers/mailer-mayven-2026-12-17.webp",
+      "offer": "15% הנחה על כל האתר + משלוח חינם, בלי קוד, עד 17.12.2026 בחצות.",
+      "hook": "פס שחור עם לוגו «mayven» בפיל ו«❄ 15% הנחה» בפיל כחול-לבן, ומתחתיו ספ…",
+      "cta": "שלושה כפתורים באותו נוסח, «15% הנחה ומשלוח חינם >>>», כולם בתוך התמונ…",
+      "drive_id": "1l_mxFlNM5_1Eo5vS0rEsTQ-kPXuhUkj-"
+    },
+    {
       "brand": "Fill It",
       "title": "הכירי: מסנן המים למקלחת, לעור ולשיער שלך >> | פרסומת (16.12)",
       "file": "mailer-fillit-2026-12-16.html",
