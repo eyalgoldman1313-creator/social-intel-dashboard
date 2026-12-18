@@ -753,6 +753,32 @@
   },
   "mailers": [
     {
+      "brand": "Fill It",
+      "title": "כל מה שרצית לדעת על מסנן המים למקלחת >> | פרסומת (18.12)",
+      "file": "mailer-fillit-2026-12-18.html",
+      "score": "7",
+      "date": "18.12.2026",
+      "time": "09:34",
+      "img": "/mailers/mailer-fillit-2026-12-18.webp",
+      "offer": "אין קוד, מחיר, הנחה או משלוח.",
+      "hook": "כמעט כל המייל הוא תמונת רקע אחת: cdn.flashyapp.com/enyhfj/BPIrPDUd.pn…",
+      "cta": "שני כפתורים בתמונה: «להכיר את המסנן החדש >>» ב-Hero ו«למסנן החדש >>»…",
+      "drive_id": "1CBq99guWlFg5tT-I7G5r5ZJx0MWZgHWS"
+    },
+    {
+      "brand": "Smiley",
+      "title": "שלא תגידו שלא אמרנו: סוף השנה בסמיילי 🤫 (17.12)",
+      "file": "mailer-smiley-2026-12-17.html",
+      "score": "6",
+      "date": "17.12.2026",
+      "time": "20:03",
+      "img": "/mailers/mailer-smiley-2026-12-17.webp",
+      "offer": "אין מחיר, אחוז הנחה, קוד, מתנה מוגדרת או תאריך.",
+      "hook": "בלוק תמונה ראשון ברוחב מלא, עם alt: «שלא תגידו שלא אמרנו: הנחות ומתנו…",
+      "cta": "אין כפתור מפורש ב-HTML",
+      "drive_id": "1nZk61OdbdGoclz2oiWg2EnFoiOlt5Z3K"
+    },
+    {
       "brand": "EcoSupp",
       "title": "Your Smart Wellness Plan 2027: הופכים בריאות להרגל יומיומי ✨ [פרסומת] (17.12)",
       "file": "mailer-ecosupp-2026-12-17.html",

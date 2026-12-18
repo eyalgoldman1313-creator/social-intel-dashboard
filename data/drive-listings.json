@@ -1,6 +1,6 @@
 {
   "_doc": "Cached Drive folder listings (refreshed by the agent with the Drive connector). Used by scripts/sync-drive.mjs and the build-time gap warning; the build never calls Drive.",
-  "fetchedAt": "2026-12-17T19:12:00+02:00",
+  "fetchedAt": "2026-12-18T19:13:51+02:00",
   "kinds": {
     "videos": {
       "root": "1gyyDmx6mPXJaO0GUL_w0zFJZf5kHdpUt",
@@ -2047,6 +2047,20 @@
           "mime": "text/html",
           "modified": "2026-12-17T17:10:39.013Z",
           "folder": "1y77XQdIhyBfgQLzORbQB5v6-svyffDOr"
+        },
+        {
+          "id": "1nZk61OdbdGoclz2oiWg2EnFoiOlt5Z3K",
+          "name": "אפיון | Smiley | מייל | שלא תגידו שלא אמרנו: סוף השנה בסמיילי | 6",
+          "mime": "text/html",
+          "modified": "2026-12-18T17:13:11.223Z",
+          "folder": "1e40tQrm8Y2nicZsELxywHwk85nhOKJeD"
+        },
+        {
+          "id": "1CBq99guWlFg5tT-I7G5r5ZJx0MWZgHWS",
+          "name": "אפיון | Fill It | מייל | כל מה שרצית לדעת על מסנן המים למקלחת | 7",
+          "mime": "text/html",
+          "modified": "2026-12-18T17:13:14.914Z",
+          "folder": "1sgqYw5-mxMx2gQwlh3tcfty6ClArBtT0"
         }
       ]
     }
