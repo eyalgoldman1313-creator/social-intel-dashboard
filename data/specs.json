@@ -753,6 +753,19 @@
   },
   "mailers": [
     {
+      "brand": "Smiley",
+      "title": "מהר, זה יצא משליטה... (20.12)",
+      "file": "mailer-smiley-2026-12-20.html",
+      "score": "7",
+      "date": "20.12.2026",
+      "time": "14:03",
+      "img": "/mailers/mailer-smiley-2026-12-20.webp",
+      "offer": "SmileyGum 1+1: 179.90₪ במקום 479.80₪, «ל-24 השעות הקרובות בלבד».",
+      "hook": "בלוק תמונה ראשון ברוחב מלא, עם alt: «היי, זאת הילה מסמיילי.",
+      "cta": "אין כפתור מפורש ב-HTML",
+      "drive_id": "1BuxT1szpYGOGOQOIjIBPKmOSpFa5gyX8"
+    },
+    {
       "brand": "Fill It",
       "title": "כל מה שרצית לדעת על מסנן המים למקלחת >> | פרסומת (18.12)",
       "file": "mailer-fillit-2026-12-18.html",
