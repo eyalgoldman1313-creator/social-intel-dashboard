@@ -753,6 +753,19 @@
   },
   "mailers": [
     {
+      "brand": "Mycospring",
+      "title": "מבצע סוף שנה: אקסטרה 10% על הבאנדלים שלכם (פרסומת) (22.12)",
+      "file": "mailer-mycospring-2026-12-22.html",
+      "score": "7.5",
+      "date": "22.12.2026",
+      "time": "10:02",
+      "img": "/mailers/mailer-mycospring-2026-12-22.webp",
+      "offer": "אקסטרה 10% על כל באנדל באתר, «מעבר להנחה שכבר יש עליו»",
+      "hook": "רצועת לוגו MYCOSPRING ושורת ניווט («חנות הפטריות», «הנמכרים ביותר», «…",
+      "cta": "כפתורי «קנה עכשיו» בבורדו מתחת לכל אחד מ-8 הבאנדלים",
+      "drive_id": "1SizIqyC2RxzLXTyI6_pfZLJMEn-c6owI"
+    },
+    {
       "brand": "Smiley",
       "title": "מהר, זה יצא משליטה... (20.12)",
       "file": "mailer-smiley-2026-12-20.html",
