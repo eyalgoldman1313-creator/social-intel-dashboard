@@ -110,6 +110,42 @@ test('brand names such as Craftly are not treated as Google ad ids', () => {
   assert.ok(extractAdIds('By Harmony CR041770 ו-EcoSupp CR12687546336862535681').includes('CR041770'));
 });
 
+test('platform headers do not repeat the platform name or the week date', () => {
+  const meta = entries.find((e) => e.date === '2026-12-21' && e.brand === 'Meta');
+  const html = renderWinnerCard(meta, { lib, showDate: false });
+  assert.match(html, /<span class="chip plat-meta">Meta<\/span>/);
+  assert.doesNotMatch(html, /<h3 class="wc-brand"><bdi>Meta<\/bdi><\/h3>/);
+  assert.doesNotMatch(html, /class="wc-date"/);
+  const brand = renderWinnerCard(entries.find((e) => e.date === '2026-12-21' && e.brand === 'Mycolivia'), { lib, showDate: false });
+  assert.match(brand, /<h3 class="wc-brand"><bdi>Mycolivia<\/bdi><\/h3>/);
+  assert.doesNotMatch(brand, /class="wc-date"/);
+});
+
+test('each sub-row label appears once and header ids stay out of the card chrome', () => {
+  const google = entries.find((e) => e.date === '2026-12-21' && e.brand === 'Google');
+  const parsed = parseWinnerChange(google);
+  const labels = parsed.rows.map((r) => r.label);
+  assert.equal(new Set(labels).size, labels.length);
+  const html = renderWinnerCard(google, { lib });
+  const header = html.match(/<header class="wc-head">[\s\S]*?<\/header>/)[0];
+  assert.doesNotMatch(header, /CR12687546336862535681/);
+  assert.match(html, /wc-ids/);
+  assert.ok(visibleText(html).includes('CR12687546336862535681'));
+});
+
+test('verification sentences move into the scan disclosure and stay recoverable', () => {
+  const meta = entries.find((e) => e.date === '2026-12-21' && e.brand === 'Meta');
+  const parsed = parseWinnerChange(meta);
+  assert.ok(parsed.tech.some((s) => /q=<id>/.test(s) && /No ads match/.test(s)));
+  assert.equal(parsed.rows.some((r) => r.sentences.some((s) => /No ads match/.test(s))), false);
+  const html = renderWinnerCard(meta, { lib });
+  const main = html.match(/<div class="wc-rows">[\s\S]*?<\/div>\s*<div class="wc-ids"|<div class="wc-rows">[\s\S]*?<\/div>\s*<details/)[0];
+  assert.doesNotMatch(main, /No ads match/);
+  assert.match(html, /הערות אימות וסריקה/);
+  assert.match(html, /הטקסט המלא/);
+  assert.deepEqual(missingTokens(meta.text, html), []);
+});
+
 test('signals are extracted only when the source text actually contains them', () => {
   assert.deepEqual(detectSignals('אין כאן שום סימן מוכר').map((s) => s.id), []);
   const goom = entries.find((e) => e.date === '2026-12-21' && e.brand === 'GOOM');

@@ -66,9 +66,11 @@ export function detectSignals(text) {
   return out;
 }
 
+const PRIMARY_INSIGHT_RE = /Top\s*10|#\d|הוק|פתיח|"[^"]{4,}"|״[^״]{4,}״|נכנס|יצא|חזר|הצעה|מבצע|Brainy/;
+
 export function classifySentence(sentence) {
   const s = String(sentence || '');
-  if (isPureTechnical(s)) return 'tech';
+  if (isTechnicalSentence(s) && !PRIMARY_INSIGHT_RE.test(s)) return 'tech';
   if (/Top\s*10|#\d/.test(s)) return 'top10';
   if (/הוק|פתיח|"[^"]{4,}"|״[^״]{4,}״/.test(s)) return 'hooks';
   if (/הצעה|מבצע|הנחה|משלוח חינם|1\+1|Brainy/.test(s)) return 'offers';
@@ -109,17 +111,18 @@ export function parseWinnerChange(entry) {
     parsed.sentences = sentences;
     parsed.ids = extractAdIds([parsed.id, text].filter(Boolean).join(' '));
     parsed.signals = detectSignals(text);
-    parsed.tech = sentences.filter((s) => isTechnicalSentence(s));
-    const rows = [];
+    parsed.tech = sentences.filter((s) => classifySentence(s) === 'tech' || isTechnicalSentence(s));
+    const grouped = new Map();
+    const order = [];
     for (const sentence of sentences) {
       const key = classifySentence(sentence);
       if (key === 'tech') continue;
-      const last = rows[rows.length - 1];
-      if (last && last.key === key) last.sentences.push(sentence);
-      else rows.push({ key, label: ROW_LABEL[key], sentences: [sentence] });
+      if (!grouped.has(key)) { grouped.set(key, []); order.push(key); }
+      grouped.get(key).push(sentence);
     }
+    const rows = order.map((key) => ({ key, label: ROW_LABEL[key], sentences: grouped.get(key) }));
     const structured = parsed.signals.length > 0 || parsed.tech.length > 0 || rows.some((r) => r.key !== 'body') || sentences.length > 1;
-    if (!rows.length || !structured) {
+    if (!structured) {
       parsed.fallback = true;
       parsed.rows = [{ key: 'body', label: ROW_LABEL.body, sentences: sentences.length ? sentences : [text] }];
     } else {
@@ -188,14 +191,17 @@ function searchBlob(parsed) {
     .filter(Boolean).join(' ');
 }
 
-export function renderWinnerCard(entry, { lib } = {}) {
+export function renderWinnerCard(entry, { lib, showDate = false } = {}) {
   const parsed = parseWinnerChange(entry);
   const plat = parsed.platform;
   const platLabel = PLATFORM_LABEL[plat] || plat;
   const kind = parsed.kind;
+  const brandDiffers = parsed.brand && parsed.brand !== platLabel;
   const signals = parsed.signals.map((s) => `<span class="wc-sig wc-sig-${esc(s.tone)}">${esc(s.label)}</span>`).join('');
   const ids = parsed.ids.map((id) => idChip(id, plat, lib)).join('');
-  const rows = parsed.rows.map((row) => `<div class="wc-row"><div class="wc-k">${esc(row.label)}</div><div class="wc-v">${row.sentences.map((s) => `<p>${formatRichText(s, { platform: plat, lib })}</p>`).join('')}</div></div>`).join('');
+  const rows = parsed.rows.length
+    ? parsed.rows.map((row) => `<div class="wc-row"><div class="wc-k">${esc(row.label)}</div><div class="wc-v">${row.sentences.map((s) => `<p>${formatRichText(s, { platform: plat, lib })}</p>`).join('')}</div></div>`).join('')
+    : '<p class="wc-fallback-note">עיקר העדכון נמצא בהערות האימות ובטקסט המלא.</p>';
   const tech = parsed.tech.length
     ? `<details class="wc-tech"><summary>הערות אימות וסריקה (${parsed.tech.length})</summary><div class="wc-tech-body">${parsed.tech.map((s) => `<p>${formatRichText(s, { platform: plat, lib })}</p>`).join('')}</div></details>`
     : '';
@@ -204,9 +210,8 @@ export function renderWinnerCard(entry, { lib } = {}) {
   return `<article class="wc-card${parsed.fallback ? ' wc-fallback' : ''}" data-date="${esc(parsed.date)}" data-kind="${esc(kind)}" data-brand="${esc(parsed.brand)}" data-platform="${esc(plat)}" data-search="${esc(searchBlob(parsed))}">
     <header class="wc-head">
       <span class="chip plat-${esc(plat)}">${esc(platLabel)}</span>
-      <h3 class="wc-brand"><bdi>${esc(parsed.brand)}</bdi></h3>
-      <time class="wc-date" datetime="${esc(parsed.date)}" dir="ltr">${esc(fmtILDate(parsed.date))}</time>
-      ${parsed.id ? idChip(parsed.id, plat, lib) : ''}
+      ${brandDiffers ? `<h3 class="wc-brand"><bdi>${esc(parsed.brand)}</bdi></h3>` : `<h3 class="wc-brand visually-hidden">${esc(parsed.brand)}</h3>`}
+      ${showDate ? `<time class="wc-date" datetime="${esc(parsed.date)}" dir="ltr">${esc(fmtILDate(parsed.date))}</time>` : ''}
     </header>
     ${signals ? `<div class="wc-sigs">${signals}</div>` : ''}
     ${fallbackNote}
@@ -228,7 +233,7 @@ export function renderWinnerChangesPanel(entries, { lib, section } = {}) {
   const toolbar = list.length ? `<div class="wc-toolbar" role="region" aria-label="סינון שינויים במנצחות">
     <label class="wc-pair"><span>שבוע</span><select id="wc-week" aria-label="סינון לפי שבוע">${weekOpts}</select></label>
     <label class="wc-pair"><span>תצוגה</span><select id="wc-kind" aria-label="סינון לפי פלטפורמה או מותג">${brandOpts}</select></label>
-    <label class="wc-pair wc-search-pair"><span>חיפוש</span><input id="wc-search" type="search" placeholder="חיפוש בטקסט או במזהה" aria-label="חיפוש בשינויים במנצחות"></label>
+    <label class="wc-pair wc-search-pair"><span>חיפוש</span><input id="wc-search" type="search" placeholder="חיפוש" aria-label="חיפוש בשינויים במנצחות"></label>
     <button type="button" class="fbtn wc-expand" id="wc-expand" aria-pressed="false">הרחב שבועות</button>
     <p class="wc-count" id="wc-count">${list.length} עדכונים</p>
   </div>
@@ -241,14 +246,14 @@ export function renderWinnerChangesPanel(entries, { lib, section } = {}) {
     return `<section class="wc-week" data-date="${esc(g.date)}">
       <details class="wc-week-box"${open}>
         <summary class="wc-week-sum"><span class="wc-week-date" dir="ltr">${esc(fmtILDate(g.date))}</span><span class="wc-week-n">${g.items.length} עדכונים</span></summary>
-        ${platforms.length ? `<h3 class="wc-h">סיכומי פלטפורמה</h3><div class="wc-grid wc-grid-plat">${platforms.map((e) => renderWinnerCard(e, { lib })).join('')}</div>` : ''}
-        ${brandsInWeek.length ? `<h3 class="wc-h">שינויים לפי מותג</h3><div class="wc-grid">${brandsInWeek.map((e) => renderWinnerCard(e, { lib })).join('')}</div>` : ''}
+        ${platforms.length ? `<h3 class="wc-h">סיכומי פלטפורמה</h3><div class="wc-grid wc-grid-plat">${platforms.map((e) => renderWinnerCard(e, { lib, showDate: false })).join('')}</div>` : ''}
+        ${brandsInWeek.length ? `<h3 class="wc-h">שינויים לפי מותג</h3><div class="wc-grid">${brandsInWeek.map((e) => renderWinnerCard(e, { lib, showDate: false })).join('')}</div>` : ''}
       </details>
     </section>`;
   }).join('');
 
   const inner = list.length
-    ? `<p class="scope">עדכוני מנצחות שבועיים, מקובצים לפי תאריך מהחדש לישן. סיכומי Meta / Google / TikTok מופרדים מכרטיסי המותגים. מזהי מודעות מוצגים כצ׳יפים, והערות אימות נשארות בלחיצה אחת. כל המספרים, ההוקים, ההצעות וההסתייגויות נשמרים מהמקור.</p>${toolbar}<div class="wc-feed" id="wc-feed">${body}</div>`
+    ? `<p class="scope">עדכוני מנצחות שבועיים לפי תאריך, עם סיכומי פלטפורמה בנפרד מכרטיסי המותגים.</p>${toolbar}<div class="wc-feed" id="wc-feed">${body}</div>`
     : '<p class="fine">אין עדיין שינויים במנצחות.</p>';
 
   if (typeof section === 'function') return section('winners', 'שינויים במנצחות', inner);

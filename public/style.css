@@ -443,6 +443,7 @@ a.info-i{display:inline-grid;place-items:center;width:1.35rem;height:1.35rem;mar
 .wc-head{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-block-end:8px}
 .wc-brand{margin:0;font-size:1.05rem;min-inline-size:0}
 .wc-date{margin-inline-start:auto;font-size:.82rem;font-weight:700;color:var(--mut);font-variant-numeric:tabular-nums}
+#winners .scope{margin-block:0 10px}
 .wc-sigs{display:flex;flex-wrap:wrap;gap:6px;margin-block:0 10px}
 .wc-sig{display:inline-flex;align-items:center;font-size:.75rem;font-weight:700;padding:2px 9px;border-radius:999px;background:#eef2f7;color:#334155}
 .wc-sig-up{background:#d1fae5;color:#065f46}
@@ -472,11 +473,19 @@ a.wc-id:hover{background:#d7e7ff}
   .wc-pair span{position:absolute;inline-size:1px;block-size:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
   .wc-pair{position:relative;flex:0 0 auto}
   .wc-toolbar select,.wc-toolbar input[type="search"]{font-size:13px;height:36px}
-  .wc-toolbar select{max-inline-size:7.4rem}
-  .wc-toolbar input[type="search"]{inline-size:7.2rem;min-inline-size:7.2rem}
+  .wc-toolbar select{max-inline-size:6.6rem}
+  .wc-toolbar input[type="search"]{inline-size:5.6rem;min-inline-size:5.6rem}
+  .wc-count{display:none}
   .wc-expand{flex:0 0 auto;white-space:nowrap;padding-inline:10px}
   .wc-count{margin-inline-start:0;flex:0 0 auto}
-  .wc-grid,.wc-grid-plat{grid-template-columns:minmax(0,1fr);padding-inline:10px}
-  .wc-h{margin-inline:10px}
+  .wc-grid,.wc-grid-plat{grid-template-columns:minmax(0,1fr);padding-inline:0;gap:8px}
+  .wc-h{margin:10px 0 6px}
   .wc-date{margin-inline-start:0}
+  #winners.panel{padding-inline:10px}
+  .wc-week-box{border:0;border-radius:0;background:transparent}
+  .wc-week-sum{padding-inline:0;padding-block:10px}
+  .wc-week-box[open] .wc-week-sum{border-bottom:1px solid var(--line)}
+  .wc-card{border-inline:0;border-radius:0;padding:10px 2px;background:#fff;box-shadow:none}
+  .wc-card + .wc-card{border-block-start:1px solid var(--line)}
+  .wc-tech,.wc-full{border-inline:0;border-radius:8px}
 }
