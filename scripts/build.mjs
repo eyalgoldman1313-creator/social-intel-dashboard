@@ -6,6 +6,7 @@ import vm from 'node:vm';
 import { mdToHtml } from './md.mjs';
 import { fixLinks } from './fix-external-links.mjs';
 import { makeRenderer, loadJson, loadDriveLinks, rankTop10, nicheIds } from './creatives.mjs';
+import { renderWinnerChangesPanel } from './winner-changes.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const dist = join(root, 'dist');
@@ -259,9 +260,11 @@ function render(scan, prev, { isLatest, scans }) {
   { const ws = Object.values(top10.weeks || {}).sort((a, b) => a.key.localeCompare(b.key)); const lw = ws[ws.length - 1];
     if (lw && !lw.niche) { lw.nicheBrands = nicheIds(brands); lw.niche = rankTop10(creatives.items || [], { brandIds: lw.nicheBrands }); } }
   const lib = (id) => `https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&id=${id}&media_type=all`;
-  const wc = (data.winnerChanges || []).slice().sort((a, b) => b.date.localeCompare(a.date));
-  const changesHtml = wc.length ? `<div class="callout"><h3>שינויים במנצחות</h3><ul>${wc.map((c) => `<li><b dir="ltr">${c.date.split('-').reverse().join('.')}</b> · ${bdi(c.brand)}${c.id ? ` · ${c.platform === 'meta' ? `<a href="${lib(c.id)}" target="_blank" rel="noopener noreferrer" dir="ltr">${c.id}</a>` : `<span dir="ltr">${c.id}</span>`}` : ''} – ${esc(c.text)}</li>`).join('')}</ul></div>` : '';
-  const top10Panel = CR.top10Panel({ top10, creatives, brands, scanDate: scan.date }).replace(/(<section[^>]*>(?:\s*<div class="panel-head">[\s\S]*?<\/div>\s*<\/div>)?)/, (m) => m + changesHtml);
+  const top10Panel = CR.top10Panel({ top10, creatives, brands, scanDate: scan.date }).replace(
+    /(<section[^>]*>(?:\s*<div class="panel-head">[\s\S]*?<\/div>\s*<\/div>)?)/,
+    (m) => `${m}<p class="gal-link"><a href="#winners" data-go="winners">שינויים במנצחות ←</a></p>`,
+  );
+  const winnersPanel = renderWinnerChangesPanel(data.winnerChanges || [], { lib, section });
   const galleryHint = (txt) => `<p class="gal-link"><a href="#creatives" data-go="creatives">🖼 ${txt} ←</a></p>`;
 
   // ----- Meta -----
@@ -444,13 +447,13 @@ function render(scan, prev, { isLatest, scans }) {
 
   // Importance order. First item is the default tab. regulatory lives inside actions; limits is opened from the header/footer (#limits), not the nav.
   // Known ids are re-sorted so a later edit that appends or reshuffles this list keeps the order. New ids stay at the end.
-  const TAB_ORDER = ['top10', 'creatives', 'overview', 'trends', 'competitors', 'meta', 'tiktok', 'google', 'organic', 'actions', 'mailers'];
+  const TAB_ORDER = ['top10', 'winners', 'creatives', 'overview', 'trends', 'competitors', 'meta', 'tiktok', 'google', 'organic', 'actions', 'mailers'];
   const HIDDEN_NAV = new Set(['regulatory', 'limits']);
   const HOT = new Set(['top10', 'creatives']);
-  const tabs = [['top10', 'Top 10 השבוע'], ['creatives', 'קריאייטיבים חזקים'], ['overview', 'סקירה כללית'], ['trends', 'מגמות ועונתיות'], ['competitors', 'מתחרים'], ['meta', 'Meta'], ['tiktok', 'TikTok'], ['google', 'Google'], ['organic', 'נראות אורגנית'], ['actions', 'המלצות ליישום'], ['mailers', 'מיילרים']]
+  const tabs = [['top10', 'Top 10 השבוע'], ['winners', 'שינויים במנצחות'], ['creatives', 'קריאייטיבים חזקים'], ['overview', 'סקירה כללית'], ['trends', 'מגמות ועונתיות'], ['competitors', 'מתחרים'], ['meta', 'Meta'], ['tiktok', 'TikTok'], ['google', 'Google'], ['organic', 'נראות אורגנית'], ['actions', 'המלצות ליישום'], ['mailers', 'מיילרים']]
     .filter(([id]) => !HIDDEN_NAV.has(id))
     .sort((a, b) => (TAB_ORDER.indexOf(a[0]) < 0 ? 1000 : TAB_ORDER.indexOf(a[0])) - (TAB_ORDER.indexOf(b[0]) < 0 ? 1000 : TAB_ORDER.indexOf(b[0])));
-  const panelById = { top10: top10Panel, creatives: creativesPanel, overview, trends: seasonPanel, competitors: compPanel, meta: metaPanel, tiktok: tiktokPanel, google: googlePanel, organic: organicPanel, actions: actionsPanel, mailers: mailersPanel };
+  const panelById = { top10: top10Panel, winners: winnersPanel, creatives: creativesPanel, overview, trends: seasonPanel, competitors: compPanel, meta: metaPanel, tiktok: tiktokPanel, google: googlePanel, organic: organicPanel, actions: actionsPanel, mailers: mailersPanel };
   const nav = `<nav class="tabs" aria-label="סעיפים"><div class="tabs-in" role="tablist">${tabs.map(([id, t]) => `<a href="#${id}" role="tab" data-go="${id}" class="${id === 'top10' ? 'on ' : ''}${HOT.has(id) ? 'hot' : ''}">${t}</a>`).join('')}</div></nav>`;
 
   return labelMatrixTables(`<!doctype html>
@@ -482,6 +485,7 @@ ${CR.lightbox}
 <script type="application/json" id="commerce-events">${JSON.stringify(commerceEvents).replace(/</g, '\\u003c')}</script>
 <script src="/events.js" defer></script>
 <script src="/mailer-sort.js" defer></script>
+<script src="/winner-changes.js" defer></script>
 <script src="/app.js" defer></script>
 </body></html>`);
 }
