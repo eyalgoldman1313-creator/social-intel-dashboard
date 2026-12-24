@@ -1,6 +1,6 @@
 {
   "_doc": "Cached Drive folder listings (refreshed by the agent with the Drive connector). Used by scripts/sync-drive.mjs and the build-time gap warning; the build never calls Drive.",
-  "fetchedAt": "2026-12-20T19:09:50+02:00",
+  "fetchedAt": "2026-12-24T19:09:50+02:00",
   "kinds": {
     "videos": {
       "root": "1gyyDmx6mPXJaO0GUL_w0zFJZf5kHdpUt",
@@ -2075,6 +2075,13 @@
           "mime": "text/html",
           "modified": "2026-12-22T17:13:59.977Z",
           "folder": "1aXYBb3YeyStLbM6XdDNew5RVdoZkVQN-"
+        },
+        {
+          "id": "1U3Dxcn4iA33Vp6UIg6hFtN8Z3YWFph0n",
+          "name": "אפיון | Mayven | מייל | הארבעה של אייל, עכשיו באריזה אחת | 7",
+          "mime": "text/html",
+          "modified": "2026-12-24T17:09:31.319Z",
+          "folder": "1BEw4_loaI5mI5Vj6HOomKgTKseGs_sQ0"
         }
       ]
     }
