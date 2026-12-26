@@ -753,6 +753,19 @@
   },
   "mailers": [
     {
+      "brand": "Smiley",
+      "title": "זה קצת מביך אותי לכתוב (26.12)",
+      "file": "mailer-smiley-2026-12-26.html",
+      "score": "6.5",
+      "date": "26.12.2026",
+      "time": "18:32",
+      "img": "/mailers/mailer-smiley-2026-12-26.webp",
+      "offer": "«❤בונוס קטן - השארתי לך גם 30% הנחה ומשלוח חינם.",
+      "hook": "«היי, זאת הילה מסמיילי.",
+      "cta": "אין כפתור.",
+      "drive_id": "196GRKVYhriP23N5KCCkXCaL82GyP_BN8"
+    },
+    {
       "brand": "Mayven",
       "title": "הארבעה של אייל, עכשיו באריזה אחת | פרסומת (24.12)",
       "file": "mailer-mayven-2026-12-24.html",
