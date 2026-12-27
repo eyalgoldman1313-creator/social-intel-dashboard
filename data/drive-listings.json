@@ -1,6 +1,6 @@
 {
   "_doc": "Cached Drive folder listings (refreshed by the agent with the Drive connector). Used by scripts/sync-drive.mjs and the build-time gap warning; the build never calls Drive.",
-  "fetchedAt": "2026-12-26T19:12:27+02:00",
+  "fetchedAt": "2026-12-27T19:12:31+02:00",
   "kinds": {
     "videos": {
       "root": "1gyyDmx6mPXJaO0GUL_w0zFJZf5kHdpUt",
@@ -2089,6 +2089,20 @@
           "mime": "text/html",
           "modified": "2026-12-26T17:12:16.835Z",
           "folder": "1e40tQrm8Y2nicZsELxywHwk85nhOKJeD"
+        },
+        {
+          "id": "1Gv8mJtbBUFFm6GEhjI8OrjoFwm_FP3_Z",
+          "name": "אפיון | Pups | מייל | מבצע תחילת השנה נפתח כבר עכשיו: עד 50% הנחה ומתנות | 7.5",
+          "mime": "text/html",
+          "modified": "2026-12-27T17:12:13.349Z",
+          "folder": "1s_bOfCQm-qTh6qPWEDvltOYQlKT0jMUP"
+        },
+        {
+          "id": "1hLwx1aV72oYLrPa9le-2a3-qiaDGxY1w",
+          "name": "אפיון | GOOM | מייל | יש לי 3 בשורות מרגשות במיוחד לפתיחת השבוע | 7",
+          "mime": "text/html",
+          "modified": "2026-12-27T17:12:12.047Z",
+          "folder": "1mFv5BuUaFai7itDS-weVwwdvrxJ5IO51"
         }
       ]
     }
