@@ -1,6 +1,6 @@
 {
   "_doc": "Cached Drive folder listings (refreshed by the agent with the Drive connector). Used by scripts/sync-drive.mjs and the build-time gap warning; the build never calls Drive.",
-  "fetchedAt": "2026-12-27T19:12:31+02:00",
+  "fetchedAt": "2026-12-29T19:13:52+02:00",
   "kinds": {
     "videos": {
       "root": "1gyyDmx6mPXJaO0GUL_w0zFJZf5kHdpUt",
@@ -2103,6 +2103,20 @@
           "mime": "text/html",
           "modified": "2026-12-27T17:12:12.047Z",
           "folder": "1mFv5BuUaFai7itDS-weVwwdvrxJ5IO51"
+        },
+        {
+          "id": "1kWgk6uq2kWZMQZdxn_rNV_V6lJidFUlF",
+          "name": "אפיון | Smiley | מייל | קיבלת גישה מוקדמת למתנה שלך | 7",
+          "mime": "text/html",
+          "modified": "2026-12-29T17:13:26.519Z",
+          "folder": "1e40tQrm8Y2nicZsELxywHwk85nhOKJeD"
+        },
+        {
+          "id": "1w8-swgfofsd8MkJVxoNDDF-i_YbaEIrd",
+          "name": "אפיון | Fill It | מייל | 2027 עם 15% + משלוח חינם על כל האתר | 7.5",
+          "mime": "text/html",
+          "modified": "2026-12-29T17:13:27.835Z",
+          "folder": "1sgqYw5-mxMx2gQwlh3tcfty6ClArBtT0"
         }
       ]
     }
