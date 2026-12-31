@@ -1,6 +1,6 @@
 {
   "_doc": "Cached Drive folder listings (refreshed by the agent with the Drive connector). Used by scripts/sync-drive.mjs and the build-time gap warning; the build never calls Drive.",
-  "fetchedAt": "2026-12-30T19:06:48+02:00",
+  "fetchedAt": "2026-12-31T19:08:06+02:00",
   "kinds": {
     "videos": {
       "root": "1gyyDmx6mPXJaO0GUL_w0zFJZf5kHdpUt",
@@ -2130,6 +2130,27 @@
           "name": "אפיון | Smiley | מייל | יש לך מתנה אישית ממני לשנה החדשה | 7",
           "mime": "text/html",
           "modified": "2026-12-30T17:06:34.177Z",
+          "folder": "1e40tQrm8Y2nicZsELxywHwk85nhOKJeD"
+        },
+        {
+          "id": "1BfERoEPZxN0bSBOQ4gppVAPIpabWYIhf",
+          "name": "אפיון | Mycospring | מייל | מה תיקחו איתכם ל-2027 זו ההמלצה שלנו | 7.5",
+          "mime": "text/html",
+          "modified": "2026-12-31T17:07:47.318Z",
+          "folder": "1aXYBb3YeyStLbM6XdDNew5RVdoZkVQN-"
+        },
+        {
+          "id": "1Ff2sKNnSjFn_QQ39Iop30AE8WdZrPJmH",
+          "name": "אפיון | Smiley | מייל | מחכה לך מוצר במתנה לכבוד השנה החדשה | 8",
+          "mime": "text/html",
+          "modified": "2026-12-31T17:07:49.351Z",
+          "folder": "1e40tQrm8Y2nicZsELxywHwk85nhOKJeD"
+        },
+        {
+          "id": "1txC1ofVREOLtHlk2G82390i0BXQCUj08",
+          "name": "אפיון | Smiley | מייל | זה המייל האחרון שלי השנה, ויש בו מתנה | 7.5",
+          "mime": "text/html",
+          "modified": "2026-12-31T17:07:47.683Z",
           "folder": "1e40tQrm8Y2nicZsELxywHwk85nhOKJeD"
         }
       ]

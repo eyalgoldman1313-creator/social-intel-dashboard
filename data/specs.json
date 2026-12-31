@@ -754,6 +754,45 @@
   "mailers": [
     {
       "brand": "Smiley",
+      "title": "זה המייל האחרון שלי השנה, ויש בו מתנה (31.12)",
+      "file": "mailer-smiley-2026-12-31b.html",
+      "score": "7.5",
+      "date": "31.12.2026",
+      "time": "17:06",
+      "img": "/mailers/mailer-smiley-2026-12-31b.webp",
+      "offer": "מוצר אחד לבחירה במתנה, משלמים רק 40₪ על המשלוח.",
+      "hook": "«היי, זה איתן, המנכ״ל של סמיילי.» ואז: «זה המייל האחרון שלי השנה, אז…",
+      "cta": "שלושה כפתורי HTML סגולים: «מארז ההלבנה במתנה», «SmileyFresh במתנה», «…",
+      "drive_id": "1txC1ofVREOLtHlk2G82390i0BXQCUj08"
+    },
+    {
+      "brand": "Smiley",
+      "title": "מחכה לך מוצר במתנה לכבוד השנה החדשה (31.12)",
+      "file": "mailer-smiley-2026-12-31.html",
+      "score": "8",
+      "date": "31.12.2026",
+      "time": "10:08",
+      "img": "/mailers/mailer-smiley-2026-12-31.webp",
+      "offer": "מוצר אחד לבחירה במתנה, משלמים רק 40₪ על המשלוח.",
+      "hook": "תמונת פתיחה כהה עם לוגו SMILEY, «2027 מתחילה עם מתנה.», שלושת המוצרים…",
+      "cta": "שישה כפתורים סגולים בתוך התמונות: «אני רוצה מארז ההלבנה בחינם», «אני…",
+      "drive_id": "1Ff2sKNnSjFn_QQ39Iop30AE8WdZrPJmH"
+    },
+    {
+      "brand": "Mycospring",
+      "title": "מה תיקחו איתכם ל-2027? זו ההמלצה שלנו (31.12)",
+      "file": "mailer-mycospring-2026-12-31.html",
+      "score": "7.5",
+      "date": "31.12.2026",
+      "time": "10:02",
+      "img": "/mailers/mailer-mycospring-2026-12-31.webp",
+      "offer": "אקסטרה 10% על כל באנדל, מעבר להנחה הקיימת",
+      "hook": "בראש המייל לוגו ותפריט: «חנות הפטריות», «הנמכרים ביותר», «SĒNE BEAUTY…",
+      "cta": "שמונה כפתורים «קנה עכשיו», אחד לכל באנדל, ושני כפתורים כלליים: «בואו…",
+      "drive_id": "1BfERoEPZxN0bSBOQ4gppVAPIpabWYIhf"
+    },
+    {
+      "brand": "Smiley",
       "title": "יש לך מתנה אישית ממני לשנה החדשה (30.12)",
       "file": "mailer-smiley-2026-12-30.html",
       "score": "7",
