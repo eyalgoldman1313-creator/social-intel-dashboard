@@ -754,6 +754,58 @@
   "mailers": [
     {
       "brand": "Smiley",
+      "title": "נשארו כמה שעות לקחת את המתנה שלך (1.1)",
+      "file": "mailer-smiley-2027-01-01b.html",
+      "score": "7",
+      "date": "01.01.2027",
+      "time": "14:32",
+      "img": "/mailers/mailer-smiley-2027-01-01b.webp",
+      "offer": "מוצר אחד לבחירה במתנה, משלמים רק 40₪ על המשלוח.",
+      "hook": "«היי, זה שוב איתן, בקצרה.» ואז: «הלילה בחצות אנחנו סוגרים את מתנת השנ…",
+      "cta": "שלושה כפתורי HTML סגולים: «מארז ההלבנה במתנה», «SmileyFresh במתנה», «…",
+      "drive_id": "1jvWKCUHryjEdo6hJhaGwR2gKzqlZhfiz"
+    },
+    {
+      "brand": "Pups",
+      "title": "שנה חדשה, התחלה חדשה: המבצע ממשיך (פרסומת) (1.1)",
+      "file": "mailer-pups-2027-01-01.html",
+      "score": "8",
+      "date": "01.01.2027",
+      "time": "10:12",
+      "img": "/mailers/mailer-pups-2027-01-01.webp",
+      "offer": "עד 50% הנחה + מתנות בכל רכישה, רק עד 14.1.",
+      "hook": "מייל תמונות: 11 תמונות תוכן ולוגו פוטר, כולם על track.trypups.com.",
+      "cta": "שישה כפתורים בתוך התמונות: «לכל המוצרים במבצע ←» ב-Hero, «למבצע ←» בכ…",
+      "drive_id": "1yzQkvFRnUH8juqRbfTKcPWPxfahPx_WJ"
+    },
+    {
+      "brand": "Smiley",
+      "title": "המתנה שלך נסגרת הלילה בחצות (1.1)",
+      "file": "mailer-smiley-2027-01-01.html",
+      "score": "7.5",
+      "date": "01.01.2027",
+      "time": "10:08",
+      "img": "/mailers/mailer-smiley-2027-01-01.webp",
+      "offer": "מוצר אחד לבחירה במתנה, משלמים רק 40₪ על המשלוח.",
+      "hook": "«היי, זה איתן, המנכ״ל של סמיילי.» ואז: «קודם כל, 2027 טובה.» ואחריה:…",
+      "cta": "שלושה כפתורי HTML סגולים: «מארז ההלבנה במתנה», «SmileyFresh במתנה», «…",
+      "drive_id": "1auVSBzAgPpfqaN3UzgfvJVQvGSmcH6p7"
+    },
+    {
+      "brand": "Fill It",
+      "title": "בוקר טוב 2027! 15% + משלוח חינם ממשיך >> | פרסומת (1.1)",
+      "file": "mailer-fillit-2027-01-01.html",
+      "score": "7",
+      "date": "01.01.2027",
+      "time": "10:00",
+      "img": "/mailers/mailer-fillit-2027-01-01.webp",
+      "offer": "15% הנחה + משלוח חינם על כל האתר, עד 02/01/27.",
+      "hook": "בראש שורת טקסט חיה «אם אינך רואה מייל זה לחצי כאן».",
+      "cta": "שני כפתורים כחולים כהים בתוך התמונות: «למימוש של השנה החדשה <<» ב-Her…",
+      "drive_id": "1Jx7_EFqcVLJ5UcMHGHV7ELgcy6cz28tq"
+    },
+    {
+      "brand": "Smiley",
       "title": "זה המייל האחרון שלי השנה, ויש בו מתנה (31.12)",
       "file": "mailer-smiley-2026-12-31b.html",
       "score": "7.5",
